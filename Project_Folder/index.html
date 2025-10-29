@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Surprise — Nawla 💖</title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;600;800&family=Pacifico&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- PAGE LOCK -->
+  <main id="page-lock" class="page active">
+    <div class="card lock-card">
+      <div class="top-bar"></div>
+      <div class="wrap-lock">
+        <div class="photo-wrap">
+          <img id="profilePhoto" src="images/WhatsApp Image 2025-10-28 at 22.32.33_fee434e4.jpg" alt="profile" />
+        </div>
+
+        <div class="pin-wrap">
+          <div id="pinDisplay" class="pin-display">
+            <div class="dot" data-index="0"></div>
+            <div class="dot" data-index="1"></div>
+            <div class="dot" data-index="2"></div>
+            <div class="dot" data-index="3"></div>
+            <div class="dot" data-index="4"></div>
+            <div class="dot" data-index="5"></div>
+          </div>
+
+          <div class="numpad" id="numpad">
+            <button class="num">1</button>
+            <button class="num">2</button>
+            <button class="num">3</button>
+            <button class="num">4</button>
+            <button class="num">5</button>
+            <button class="num">6</button>
+            <button class="num">7</button>
+            <button class="num">8</button>
+            <button class="num">9</button>
+            <button class="num clear">⌫</button>
+            <button class="num">0</button>
+            <button class="num ok">✔</button>
+          </div>
+
+          <p class="hint">Masukin kode rahasia 6 angka ya 😜 — PIN: <b>291008</b></p>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- PAGE GIFT -->
+  <main id="page-gift" class="page">
+    <div class="card gift-card">
+      <div class="bday-header">ada sesuatu buat kamu 😚</div>
+      <div class="gift-stage">
+        <div id="giftBox" class="gift-box" title="Klik buat buka kado~">
+          <div class="lid"></div>
+          <div class="box-body"></div>
+          <div class="ribbon"></div>
+        </div>
+        <button id="openGiftBtn" class="open-gift-btn">Buka Kadonya 🎁</button>
+      </div>
+    </div>
+  </main>
+
+  <!-- PAGE BDAY -->
+  <main id="page-bday" class="page">
+    <div class="card bday-card">
+      <div class="bday-header">🎂 Happy Birthday, Nawla 🎂</div>
+
+      <div class="hero">
+        <div class="hero-text">
+          <div class="video-wrap">
+            <video id="heroVideo" src="video/WhatsApp Video 2025-10-29 at 22.57.43_5ef5daa6.mp4" autoplay muted playsinline loop></video>
+          </div>
+          <h1 id="greetTitle">hai, Nawla 🌸</h1>
+          <p id="greetSub">
+            Selamat ulang tahun ya, semoga lo selalu bahagia di setiap langkah lo.  
+            Gue tau gue bukan orang sempurna — sering nyebelin, kadang bikin lo kesel,  
+            tapi sumpah, tiap momen bareng lo tuh masih keinget jelas banget di kepala gue.  
+            Maaf kalo dulu gue kurang bisa jagain perasaan lo dengan baik.  
+            Gue cuma pengen lo tau... lo pernah jadi bagian paling berharga dalam hidup gue 🥺💔  
+            Semoga lo dapetin semua hal yang dulu pernah lo impiin,  
+            dan semoga, lo ga pernah ngerasa sendiri di dunia ini.  
+            Gue masih di sini, diem-diem tetep doain yang terbaik buat lo 🤍✨  
+          </p>
+        </div>
+
+      </div>
+
+      <div class="actions">
+        <button class="bubble-btn" id="btnProfile">👤 Profile</button>
+        <button class="bubble-btn" id="btnSeventeen">🎈 17</button>
+        <button class="bubble-btn" id="btnRead">💌 Read Me</button>
+      </div>
+
+      <div class="content-box" id="contentBox">
+        <p class="small-note">
+          Kadang gue kangen, tapi gue tau waktu ga bisa diputar ulang.  
+          Jadi kali ini, gue cuma mau bilang makasih... karena lo pernah ada buat gue.  
+          Klik tombol di atas ya, gue nyiapin sesuatu dari hati buat lo 💝
+        </p>
+      </div>
+
+      <div class="signature">
+        (made by ucup) — dari seseorang yang masih inget tiap detik bareng lo 🥺
+      </div>
+    </div>
+  </main>
+
+  <canvas id="confetti-canvas"></canvas>
+  <audio id="bgm" loop preload="auto">
+    <source src="audio/Ariana Grande - we can’t be friends (wait for your love _ Lirik Terjemahan (1).mp3" type="audio/mpeg">
+  </audio>
+  <script src="script.js"></script>
+</body>
+</html>
